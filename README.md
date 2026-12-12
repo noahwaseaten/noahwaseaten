@@ -4,8 +4,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="sofia-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="sofia-light.svg"/><img src="sofia-dark.svg" alt="sofia-based" width="150"/></picture>
 
-i build the things i go looking for and can't find.<br>
-into music, design, and always stuck on the question of how something could be better
+making things on the internet. into music and design.<br>
+obsessed with finding how things could be better, then making them that way.
 
 <img src="https://count.getloli.com/@noahwaseaten?theme=moebooru&padding=1&darkmode=0" alt="visitors"/><br>
 people who ended up here
@@ -24,6 +24,8 @@ people who ended up here
 <a href="https://lionmadness.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/waybill-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/waybill-light.svg"/><img src="cards/waybill-dark.svg" alt="Waybill: delivery platform for minecraft servers, with a web storefront, a discord bot and a paper plugin" width="800"/></picture></a>
 -->
 
-<a href="https://ultra.lionheart.bg/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/lioncentral-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/lioncentral-light.svg"/><img src="cards/lioncentral-dark.svg" alt="Lion Central: internal hub and LED arch editor for Lion Heart" width="400"/></picture></a><a href="https://ultra.lionheart.bg/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/pushy-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/pushy-light.svg"/><img src="cards/pushy-dark.svg" alt="Pushy: live push-up counter for Lion Heart" width="400"/></picture></a><a href="https://github.com/noahwaseaten/Aether"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/aether-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/aether-light.svg"/><img src="cards/aether-dark.svg" alt="Aether: Monster Hunter: World overlay" width="400"/></picture></a><a href="https://lionmadness.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/lionmadness-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/lionmadness-light.svg"/><img src="cards/lionmadness-dark.svg" alt="Lion Madness: vanilla+ minecraft server and community site" width="400"/></picture></a>
+<a href="https://valordle.noahwaseaten.com"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/valordle-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/valordle-light.svg"/><img src="cards/valordle-dark.svg" alt="Valordle: daily guessing games for VALORANT and League, made to look like the game clients" width="400"/></picture></a><a href="https://lionmadness.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/lionmadness-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/lionmadness-light.svg"/><img src="cards/lionmadness-dark.svg" alt="Lion Madness: vanilla+ minecraft server and community site" width="400"/></picture></a>
+<a href="https://ultra.lionheart.bg/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/lioncentral-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/lioncentral-light.svg"/><img src="cards/lioncentral-dark.svg" alt="Lion Central: internal hub and LED arch editor for Lion Heart, used every September" width="400"/></picture></a><a href="https://ultra.lionheart.bg/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/pushy-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/pushy-light.svg"/><img src="cards/pushy-dark.svg" alt="Pushy: live push-up counter for Lion Heart, used every September" width="400"/></picture></a>
+<a href="https://github.com/noahwaseaten/Aether"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/aether-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/aether-light.svg"/><img src="cards/aether-dark.svg" alt="Aether: Monster Hunter: World overlay, no longer maintained" width="400"/></picture></a>
 
 </div>
