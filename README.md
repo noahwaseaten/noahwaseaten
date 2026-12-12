@@ -18,8 +18,6 @@ people who ended up here
 
 ### things i've made
 
-<a href="https://shield.noahwaseaten.com"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/shield-featured-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/shield-featured-light.svg"/><img src="cards/shield-featured-dark.svg" alt="Shield: three free apps for Bulgaria, for the air, rivers and forest fires" width="800"/></picture></a>
-
 <!-- hidden for now:
 <a href="https://lionmadness.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/waybill-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="cards/waybill-light.svg"/><img src="cards/waybill-dark.svg" alt="Waybill: delivery platform for minecraft servers, with a web storefront, a discord bot and a paper plugin" width="800"/></picture></a>
 -->
